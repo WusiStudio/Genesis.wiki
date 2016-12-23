@@ -1,7 +1,5 @@
-
-Genesis is a open game engine, Just enjoy it.
-
 # Genesis engine
+> Genesis is a open game engine, Just enjoy it.
 
 ## 编译
 > cmake ( gcc | clang | vistual c++ )
