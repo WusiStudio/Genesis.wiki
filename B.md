@@ -1,0 +1,1 @@
+[go to A](https://github.com/WusiStudio/Genesis/wiki/A)
